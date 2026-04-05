@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DIXZ NETWORK SCANNER 👺</title>
+    <style>
+        body { 
+            background: #0a0a0a; 
+            color: #00ff41; 
+            font-family: 'Courier New', monospace; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0; 
+        }
+        .panel { 
+            border: 2px solid #00ff41; 
+            padding: 30px; 
+            box-shadow: 0 0 20px #00ff41; 
+            background: #000;
+        }
+        h1 { color: #ff0000; margin-top: 0; }
+        .data-row { margin: 10px 0; border-bottom: 1px solid #333; padding-bottom: 5px; }
+        .label { color: #ff0000; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="panel">
+        <h1>DIXZ DATA PWNED 👿</h1>
+        <p>BENTENG DIGITAL RUNTUH 2026 👾</p>
+        
+        <div id="results">
+            <div class="data-row">SCANNING IP... 🗿</div>
+        </div>
+        
+        <p style="font-size: 10px; color: #555; margin-top: 20px;">STATUS: DATA EXPOSED BY DIXZ 🤪</p>
+    </div>
+
+    <script>
+        // LANGSUNG SIKAT DATA TANPA DISCORD 🤡
+        async function getTheData() {
+            const display = document.getElementById('results');
+            try {
+                // Ambil data dari API publik (IP Publik, bukan IP Lokal begoo! 🫵)
+                const response = await fetch('https://ipapi.co/json/');
+                const data = await response.json();
+
+                // TAMPILIN SEMUA DI LAYAR 👺
+                display.innerHTML = `
+                    <div class="data-row"><span class="label">[IP TARGET]:</span> ${data.ip} 🎯</div>
+                    <div class="data-row"><span class="label">[KOTA]:</span> ${data.city} 🏙️</div>
+                    <div class="data-row"><span class="label">[NEGARA]:</span> ${data.country_name} 🌍</div>
+                    <div class="data-row"><span class="label">[PROVIDER]:</span> ${data.org} ☠️</div>
+                    <div class="data-row"><span class="label">[KODEPOS]:</span> ${data.postal} 🗿</div>
+                `;
+
+            } catch (e) {
+                display.innerHTML = "<span style='color:red'>FAILED! TARGET PAKE PERISAI (VPN/PROXY) 🥶☠️</span>";
+            }
+        }
+
+        window.onload = getTheData;
+    </script>
+</body>
+</html>
